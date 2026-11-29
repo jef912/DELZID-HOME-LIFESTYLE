@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Delzid — premium home, kitchen, bedding, towels, curtains and lifestyle essentials in Ghana.">
+  <title>DELZID | Home • Kitchen • Lifestyle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">DELZID • HOME • KITCHEN • LIFESTYLE <span>•</span> Accra delivery available</div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Delzid home">
+      <div class="brand-icon">D</div>
+      <div class="brand-copy"><strong>DELZID</strong><small>HOME & LIFESTYLE</small></div>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="wa-pill" href="https://wa.me/233548175969?text=Hello%20Delzid%2C%20I%27d%20like%20to%20shop." target="_blank" rel="noopener">WhatsApp</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </div>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="mini-brand"><span>DELZID</span> /GHANA</div>
+        <p class="eyebrow">MAKE HOME FEEL BETTER</p>
+        <h1>Beautiful things for <em>everyday living.</em></h1>
+        <p class="hero-text">A curated collection of home appliances, kitchen essentials, bedding, towels, curtains and stylish home accessories.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-dark" href="#shop">Shop collection</a>
+          <a class="btn btn-outline" href="https://wa.me/233548175969?text=Hello%20Delzid%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp ↗</a>
+        </div>
+        <div class="hero-meta"><span>✓ Ghana Cedis pricing</span><span>✓ Accra delivery</span><span>✓ Direct ordering</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img src= "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=85"alt="Modern kitchen">
+          <div class="floating-card"><strong>DELZID</strong><span>Home • Kitchen • Lifestyle</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-strip">
+      <div class="story-avatar"><span>D</span></div>
+      <div><strong>delzidhomeandkitcheness2</strong><small>Curated home essentials • Dzorwulu, Accra</small></div>
+      <a href="#gallery">View gallery →</a>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-title"><div><span class="eyebrow">SHOP BY CATEGORY</span><h2>Everything in one place.</h2></div><p>Tap a category to filter the collection.</p></div>
+      <div class="category-row">
+        <button class="category-chip active" data-filter="All">All</button>
+        <button class="category-chip" data-filter="Kitchen">🍳 Kitchen</button>
+        <button class="category-chip" data-filter="Bedding">🛏 Bedding</button>
+        <button class="category-chip" data-filter="Towels">🧺 Towels</button>
+        <button class="category-chip" data-filter="Curtains">🪟 Curtains</button>
+      </div>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="section-title">
+        <div><span class="eyebrow">THE DELZID EDIT</span><h2>Shop the collection</h2></div>
+        <div class="shop-tools"><input id="search" type="search" placeholder="Search Delzid..."><select id="filter"><option value="All">All products</option><option value="Appliances">Appliances</option><option value="Kitchen">Kitchen</option><option value="Bedding">Bedding</option><option value="Towels">Towels</option><option value="Curtains">Curtains</option><option value="Home">Home decor</option></select></div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="instagram-section" id="gallery">
+      <div class="section-title gallery-heading">
+        <div><span class="eyebrow">@DELZIDHOMEANDKITCHENESS2</span><h2>Inside the Delzid world.</h2></div>
+        <p>Instagram inspired gallery. Click any photo to view it larger.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item tall" data-image="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1000&q=85"><img src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1000&q=85" alt="Elegant home interior"><span>View</span></button>
+        <button class="gallery-item" data-image="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85" alt="Kitchen essentials"><span>View</span></button>
+        <button class="gallery-item" data-image="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85" alt="Bedroom styling"><span>View</span></button>
+        <button class="gallery-item" data-image="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=85" alt="Modern living room"><span>View</span></button>
+        <button class="gallery-item" data-image="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85" alt="Premium sofa"><span>View</span></button>
+    </section>
+
+    <section class="social-proof">
+      <div class="profile-card">
+        <div class="profile-photo"><img src="Profile pic.jpeg" alt="Delzid profile reference"></div>
+        <div><span class="verified">DELZID</span><h3>Home. Kitchen. Lifestyle.</h3><p>Follow the latest drops, customer reviews and delivery updates.</p></div>
+        <a href="https://www.tiktok.com/@delzidhomeandkitcheness2" target="_blank" rel="noopener" class="follow-btn">Follow ↗</a>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-card">
+        <span class="eyebrow">ORDER DIRECT</span>
+        <h2>See something you like?</h2>
+        <p>Send the product name or screenshot on WhatsApp. Delzid can confirm availability, final price and delivery.</p>
+        <div class="contact-buttons">
+          <a class="btn btn-dark" href="https://wa.me/233548175969?text=Hello%20Delzid%2C%20I%20want%20to%20order%20a%20product." target="_blank" rel="noopener">WhatsApp 054 817 5969</a>
+          <a class="btn btn-outline" href="tel:+233546961716">Call 0546961716</a>
+        </div>
+        <small>Dzorwulu • Hikarie Apartment • Accra, Ghana</small>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand"><div class="brand-icon">D</div><div><strong>DELZID</strong><small>HOME & LIFESTYLE</small></div></div><p>© 2026 Delzid. Home • Kitchen • Lifestyle.</p></footer>
+
+  <div class="modal" id="imageModal" aria-hidden="true"><button class="modal-close" id="modalClose">×</button><img id="modalImage" src="" alt="Delzid gallery preview"></div>
+  <button class="back-top" id="backTop">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
